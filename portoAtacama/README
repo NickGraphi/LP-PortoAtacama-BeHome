@@ -1,0 +1,31 @@
+# Porto Atacama — Landing Page
+
+Landing page institucional do empreendimento Porto Atacama,
+localizado no Alto Petrópolis, Porto Alegre – RS.
+
+## Tecnologias
+
+- HTML5 / CSS3
+- JavaScript (Vanilla)
+- [Leaflet.js](https://leafletjs.com/) — mapa interativo
+
+## Estrutura do projeto
+
+porto-atacama/
+├── index.html
+├── style.css
+├── script.js
+└── Assets/
+    └── images/
+
+## Funcionalidades
+
+- Troca de imagens no hover (seta, logo, botões CTA, ícones de rodapé)
+- Slider de galeria com navegação por setas e dots
+- Modal de imagens com navegação por teclado (← → Esc)
+- Mapa interativo com marcador customizado
+- Botões de contato via WhatsApp
+
+## Autor
+
+Desenvolvido por Nicolas Espindola — nickpereiasjo@gmail.com
